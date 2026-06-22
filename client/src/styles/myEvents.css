@@ -1,0 +1,70 @@
+.my-events {
+  padding: 30px;
+  min-height: 100vh;
+  background-color: #f4f6f9;
+}
+
+.my-events h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1e3a8a;
+}
+
+.my-events-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.my-event-card {
+  width: 400px;
+  min-height: 250px;
+
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.my-event-card:hover {
+  transform: translateY(-5px);
+}
+
+.my-event-card h3 {
+  color: #0f172a;
+  margin-bottom: 15px;
+}
+
+.my-event-card p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.my-event-card button {
+  width: 100%;
+  margin-top: auto;
+
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.my-event-card button:hover {
+  background: #b91c1c;
+}
+
+.empty-message {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+  margin-top: 40px;
+}
